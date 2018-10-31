@@ -1,5 +1,5 @@
 ![Mina](https://image.ibb.co/jrvh8L/busca.png)
 * [Manual de usuario](https://github.com/dam-lgonzalezd01/PracticaBuscaminas-BASE18-19/wiki/Manual-de-usuario)
-* [Manual de instalacion](https://github.com/dam-lgonzalezd01)
+* [Manual de instalacion](https://github.com/dam-lgonzalezd01/PracticaBuscaminas-BASE18-19/wiki/Manual-de-Instalacion.)
 * [Mejoras propuestas](https://github.com/dam-lgonzalezd01)
 * [Pagina web del autor](https://github.com/dam-lgonzalezd01)
