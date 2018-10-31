@@ -1,4 +1,4 @@
-* [Manual de usuario](https://www.marca.com/)
-* [Manual de instalacion](https://www.marca.com/)
-* [Mejoras Propuestas](https://www.marca.com/)
+* [Manual de usuario](https://github.com/dam-lgonzalezd01/PracticaBuscaminas-BASE18-19/wiki/Manual-de-usuario)
+* [Manual de instalacion](https://github.com/dam-lgonzalezd01/PracticaBuscaminas-BASE18-19/wiki/Manual-de-Instalacion.)
+* [Mejoras Propuestas](https://github.com/dam-lgonzalezd01/PracticaBuscaminas-BASE18-19/wiki/Mejoras-Propuestas)
 * [Pagina web del autor](https://github.com/dam-lgonzalezd01/)
