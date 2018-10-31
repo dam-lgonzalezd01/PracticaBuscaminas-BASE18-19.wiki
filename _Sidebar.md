@@ -1,0 +1,5 @@
+![Mina](img src="https://image.ibb.co/jrvh8L/busca.png")
+* [Manual de usuario](https://github.com/dam-lgonzalezd01)
+* [Manual de instalacion](https://github.com/dam-lgonzalezd01)
+* [Mejoras propuestas](https://github.com/dam-lgonzalezd01)
+* [Pagina web del autor](https://github.com/dam-lgonzalezd01)
