@@ -1,5 +1,5 @@
 # Buscaminas de Luis Gonzalez Duran
-**Fecha: ** 31/10/2019
+**Fecha:** 31/10/2019
 
 **Curso: **2018/2019
 
